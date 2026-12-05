@@ -1,56 +1,56 @@
 {
-  "concurso": 3845,
-  "data": "03/12/2026",
+  "concurso": 3846,
+  "data": "04/12/2026",
   "dezenas": [
+    "01",
     "02",
-    "03",
-    "04",
-    "05",
     "06",
-    "07",
     "08",
+    "10",
     "11",
-    "13",
-    "14",
+    "12",
+    "15",
+    "16",
     "17",
     "20",
     "21",
+    "22",
     "23",
-    "25"
+    "24"
   ],
   "premiacoes": [
     {
       "descricao": "15 acertos",
       "faixa": 1,
-      "ganhadores": 0,
-      "valorPremio": 0.0
+      "ganhadores": 1,
+      "valorPremio": 4687299.42
     },
     {
       "descricao": "14 acertos",
       "faixa": 2,
-      "ganhadores": 229,
-      "valorPremio": 1907.43
+      "ganhadores": 367,
+      "valorPremio": 1844.85
     },
     {
       "descricao": "13 acertos",
       "faixa": 3,
-      "ganhadores": 8821,
+      "ganhadores": 11772,
       "valorPremio": 35.0
     },
     {
       "descricao": "12 acertos",
       "faixa": 4,
-      "ganhadores": 105174,
+      "ganhadores": 146789,
       "valorPremio": 14.0
     },
     {
       "descricao": "11 acertos",
       "faixa": 5,
-      "ganhadores": 553251,
+      "ganhadores": 809983,
       "valorPremio": 7.0
     }
   ],
-  "acumulou": true,
-  "valorAcumuladoProximoConcurso": 1458250.18,
-  "valorEstimadoProximoConcurso": 5000000.0
+  "acumulou": false,
+  "valorAcumuladoProximoConcurso": 0.0,
+  "valorEstimadoProximoConcurso": 2000000.0
 }
