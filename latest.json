@@ -1,52 +1,52 @@
 {
-  "concurso": 3856,
-  "data": "16/12/2026",
+  "concurso": 3857,
+  "data": "17/12/2026",
   "dezenas": [
     "01",
     "02",
-    "03",
     "04",
     "05",
-    "07",
+    "06",
     "08",
-    "10",
-    "11",
+    "09",
+    "12",
+    "14",
     "15",
+    "17",
+    "18",
     "19",
-    "20",
     "22",
-    "24",
     "25"
   ],
   "premiacoes": [
     {
       "descricao": "15 acertos",
       "faixa": 1,
-      "ganhadores": 1,
-      "valorPremio": 1129472.82
+      "ganhadores": 3,
+      "valorPremio": 469366.09
     },
     {
       "descricao": "14 acertos",
       "faixa": 2,
-      "ganhadores": 241,
-      "valorPremio": 1403.82
+      "ganhadores": 323,
+      "valorPremio": 1305.82
     },
     {
       "descricao": "13 acertos",
       "faixa": 3,
-      "ganhadores": 9012,
+      "ganhadores": 9342,
       "valorPremio": 35.0
     },
     {
       "descricao": "12 acertos",
       "faixa": 4,
-      "ganhadores": 104553,
+      "ganhadores": 98550,
       "valorPremio": 14.0
     },
     {
       "descricao": "11 acertos",
       "faixa": 5,
-      "ganhadores": 522463,
+      "ganhadores": 480405,
       "valorPremio": 7.0
     }
   ],
